@@ -12,11 +12,11 @@
 - 🎓 B.Sc. Mechatronics Engineering — **Cairo University** 
 - 🏫 **Data Engineering Graduate @ ITI**
 - 🏅 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)**
+- 📊 Interested in data analysis, data visualization, and turning raw data into actionable insights
+- 📈 Build interactive **Power BI** dashboards to explore data and communicate insights
 - ⚙️ Strong Data Engineering foundation with **Airflow, Spark, dbt, Snowflake** 
 - ☁️ Familiar with cloud data platforms including **GCP, Microsoft Fabric & AWS**
-- 📈 Build interactive **Power BI** dashboards to explore data and communicate insights
-- 📊 Interested in data analysis, data visualization, and turning raw data into actionable insights
-  
+
 </td>
 <td valign="top" width="50%">
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" alt="Coding GIF"/>
