@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=0d8ece&size=40&center=true&vCenter=true&width=1000&height=70&lines=Hi+There+👋,+I'm+Abdallah;Data+Engineer+%7C+Analyst+⚙️📊;">
+  <img src="https://readme-typing-svg.herokuapp.com?color=0d8ece&size=40&center=true&vCenter=true&width=1000&height=70&lines=Hi+There+👋,+I'm+Abdallah;Data+Analytics+Engineer+⚙️📊;">
 </h1>
 
 <!-- Container -->
@@ -10,13 +10,12 @@
 ## 💻 About Me
 
 - 🎓 B.Sc. Mechatronics Engineering — **Cairo University** 
-- 🏫 **Data Engineering Graduate @ ITI** 
-- 🔧 Builds end-to-end ETL/ELT pipelines, cloud data warehouses & real-time streaming systems
-- ☁️ Works with **GCP, Airflow,Spark, dbt, Snowflake & AWS** on production-grade data workflows
-- 📊 Turns raw data into insights through dimensional modeling, analytics & **Power Bi** dashboards
-- 🚀 Passionate about scalable data architecture and solving real problems with data
-
-  
+- 🏫 **Data Engineering Graduate @ ITI**
+- 🏅 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)**
+- ⚙️ Strong Data Engineering foundation with **Airflow, Spark, dbt, Snowflake** 
+- ☁️ Familiar with cloud data platforms including **GCP, Microsoft Fabric & AWS**
+- 📈 Build interactive **Power BI** dashboards to explore data and communicate insights
+- 📊 Interested in data analysis, data visualization, and turning raw data into actionable insights
   
 </td>
 <td valign="top" width="50%">
